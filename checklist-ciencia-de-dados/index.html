@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checklist de Ciência de Dados</title>
+<style>
+:root{font:16px/1.5 system-ui;color:#172c29;background:#f3f6f3;accent-color:#14624e}
+*{box-sizing:border-box}
+body{margin:0}
+main{max-width:1050px;margin:auto;padding:clamp(16px,4vw,48px)}
+header{background:#12362e;color:#fff;border-radius:20px;padding:clamp(20px,5vw,46px);margin-bottom:20px}
+h1{font-size:clamp(2rem,6vw,4rem);line-height:1.05;letter-spacing:-.055em;margin:0 0 12px}
+header p{margin:0 0 22px;color:#cee6d8}
+progress{width:100%;height:12px;display:block;margin-top:8px;accent-color:#68c7a1}
+.controls{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px}
+label{display:block;font-weight:600}
+input,select,button{font:inherit}
+.controls input,.controls select,button{width:100%;padding:10px;border:1px solid #a8b9ad;border-radius:8px;background:white;color:inherit}
+button{width:auto;cursor:pointer}
+#transfer{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#transfer label{display:flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid #a8b9ad;border-radius:8px;background:white;cursor:pointer}
+#import-file{max-width:210px;font-size:.9rem}
+#status{min-height:24px;color:#41554b;margin:10px 0}
+details{background:white;border:1px solid #d2ded5;border-radius:12px;margin:10px 0;overflow:hidden}
+summary{padding:14px 16px;font-weight:700;cursor:pointer}
+.count{display:inline-block;font-size:.85rem;color:#405c50;margin-left:.6rem;font-weight:500}
+.group{padding:0 16px 12px}
+h2{font-size:1rem;margin:12px 0 4px}
+.row{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid #e0e9e2}
+.row label{display:flex;align-items:flex-start;gap:10px;cursor:pointer;font-weight:500}
+.row input{flex:none;width:20px;height:20px;margin:2px 0 0}
+small{display:block;color:#486052}
+.done .item-title{color:#486052;text-decoration:line-through}
+a{color:#145e4a}
+footer{margin-top:22px;color:#40594f}
+li{margin:6px 0}
+@media(max-width:580px){.controls{grid-template-columns:1fr 1fr}.controls label:first-child{grid-column:1/-1}.row{gap:6px}.row a{font-size:.875rem}}
+</style>
+<script defer src="catalogo.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<main>
+<header><h1>Ciência de Dados</h1><p>Checklist de estudos · Profa. Cibele Russo · ICMC/USP</p><strong id="total">Carregando progresso…</strong><progress id="progress" aria-label="Progresso geral"></progress></header>
+<div class="controls">
+<label>Buscar conteúdo <input id="search" type="search" placeholder="Ex.: regressão, Pandas, ANOVA"></label>
+<label>Tipo <select id="type"><option value="">Todos</option><option>Vídeos</option><option>Leituras</option></select></label>
+<label>Situação <select id="filter"><option value="">Todas</option><option value="pending">Pendentes</option><option value="done">Concluídos</option></select></label>
+</div>
+<p id="status" role="status"></p>
+<div id="tracks"></div>
+<h2>Histórico de marcações</h2>
+<p id="empty-history"></p>
+<ol id="history" reversed></ol>
+<button id="more" hidden>Mostrar mais</button>
+<div id="transfer" aria-label="Transferir progresso"><button id="export" type="button">Exportar progresso</button><label for="import-file">Importar progresso <input id="import-file" type="file" accept="application/json,.json"></label></div>
+<footer><a href="https://github.com/alexander-stack1/ciencia-de-dados-cibele-russo" target="_blank" rel="noopener">Trilha original e créditos</a></footer>
+</main>
+</body>
+</html>
