@@ -1,0 +1,17 @@
+CHECKLIST DE CIÊNCIA DE DADOS — PROFA. CIBELE RUSSO
+
+O checklist pode ser hospedado gratuitamente no GitHub Pages e acessado
+pelo computador ou celular. As marcações ficam salvas no navegador atual.
+Para transferir o progresso entre aparelhos, use “Exportar progresso”
+em um aparelho e “Importar progresso” no outro.
+
+Para executar localmente, com Python 3.9 ou mais recente:
+  Windows: py servidor.py
+  Linux ou macOS: python3 servidor.py
+
+No GitHub Pages, não é necessário executar servidor.py. Os vídeos e materiais
+originais exigem internet.
+
+Fonte e créditos:
+https://github.com/alexander-stack1/ciencia-de-dados-cibele-russo
+Aulas originais da Profa. Dra. Cibele Russo (ICMC/USP).
